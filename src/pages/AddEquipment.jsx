@@ -186,11 +186,11 @@ const AddEquipment = () => {
                 <input type="number" className="owner-input" placeholder="مثال: 15000" />
               </div>
               <div className="mb-4">
-                <label className="owner-label">السعر الأسبوعي (ر.ي) <span className="text-muted" style={{fontWeight: 400}}>— اختياري</span></label>
+                <label className="owner-label">السعر الأسبوعي (ر.ي) <span className="text-muted" style={{ fontWeight: 400 }}>— اختياري</span></label>
                 <input type="number" className="owner-input" placeholder="مثال: 90000" />
               </div>
               <div className="mb-4">
-                <label className="owner-label">السعر الشهري (ر.ي) <span className="text-muted" style={{fontWeight: 400}}>— اختياري</span></label>
+                <label className="owner-label">السعر الشهري (ر.ي) <span className="text-muted" style={{ fontWeight: 400 }}>— اختياري</span></label>
                 <input type="number" className="owner-input" placeholder="مثال: 300000" />
               </div>
               <div className="mb-4">
@@ -214,7 +214,7 @@ const AddEquipment = () => {
                 <input type="number" className="owner-input" placeholder="مثال: 30" />
               </div>
               <div className="mb-4">
-                <label className="owner-label">خصم % <span className="text-muted" style={{fontWeight: 400}}>— اختياري</span></label>
+                <label className="owner-label">خصم % <span className="text-muted" style={{ fontWeight: 400 }}>— اختياري</span></label>
                 <input type="number" className="owner-input" placeholder="مثال: 10" min="0" max="100" />
               </div>
             </div>
